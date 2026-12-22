@@ -1,0 +1,98 @@
+{
+  "dataset": "Synthetic sequences from distinct held-out MNIST test images",
+  "scope": "One line of clearly separated, composited digits; not arbitrary handwriting photos or touching digits.",
+  "seed": 2026,
+  "sequences": 200,
+  "characters": 700,
+  "exact_accuracy": 0.91,
+  "segmentation_count_accuracy": 0.99,
+  "character_error_rate": 0.027142857142857142,
+  "per_length": [
+    {
+      "length": 2,
+      "sequences": 50,
+      "exact_correct": 45,
+      "segmentation_count_correct": 49,
+      "character_errors": 5,
+      "characters": 100,
+      "exact_accuracy": 0.9,
+      "character_error_rate": 0.05
+    },
+    {
+      "length": 3,
+      "sequences": 50,
+      "exact_correct": 48,
+      "segmentation_count_correct": 50,
+      "character_errors": 2,
+      "characters": 150,
+      "exact_accuracy": 0.96,
+      "character_error_rate": 0.013333333333333334
+    },
+    {
+      "length": 4,
+      "sequences": 50,
+      "exact_correct": 45,
+      "segmentation_count_correct": 50,
+      "character_errors": 6,
+      "characters": 200,
+      "exact_accuracy": 0.9,
+      "character_error_rate": 0.03
+    },
+    {
+      "length": 5,
+      "sequences": 50,
+      "exact_correct": 44,
+      "segmentation_count_correct": 49,
+      "character_errors": 6,
+      "characters": 250,
+      "exact_accuracy": 0.88,
+      "character_error_rate": 0.024
+    }
+  ],
+  "example_errors": [
+    {
+      "expected": "32",
+      "predicted": "72"
+    },
+    {
+      "expected": "59",
+      "predicted": "58"
+    },
+    {
+      "expected": "29",
+      "predicted": "24"
+    },
+    {
+      "expected": "80",
+      "predicted": "86"
+    },
+    {
+      "expected": "01",
+      "predicted": "011"
+    },
+    {
+      "expected": "463",
+      "predicted": "863"
+    },
+    {
+      "expected": "984",
+      "predicted": "986"
+    },
+    {
+      "expected": "1363",
+      "predicted": "1303"
+    },
+    {
+      "expected": "7452",
+      "predicted": "7472"
+    },
+    {
+      "expected": "6793",
+      "predicted": "6795"
+    }
+  ],
+  "p50_ms": 3.901049998603412,
+  "p95_ms": 5.660085000454273,
+  "latency_scope": "segmentation, preprocessing and batch inference on local CPU; excludes HTTP",
+  "weights_sha256": "342a4ccb0b4874c03484ad4af152b27198a5d6f096aa9a035c1f1b1b2a995612"
+}

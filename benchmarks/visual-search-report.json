@@ -1,0 +1,73 @@
+{
+  "scope": "Three transformed versions of public object photos searched against their three original images; near-duplicate functional check only, not an independent retrieval benchmark.",
+  "gallery_size": 3,
+  "queries": 3,
+  "top1": 3,
+  "mrr": 1.0,
+  "median_embedding_ms": 182.1721999986039,
+  "dimensions": 384,
+  "sources": {
+    "dog1": "https://raw.githubusercontent.com/pytorch/vision/main/gallery/assets/dog1.jpg",
+    "dog2": "https://raw.githubusercontent.com/pytorch/vision/main/gallery/assets/dog2.jpg",
+    "cat": "https://storage.googleapis.com/mediapipe-assets/cat.jpg"
+  },
+  "examples": [
+    {
+      "query": "dog1",
+      "expected": "dog1",
+      "rank": 1,
+      "ranked": [
+        {
+          "name": "dog1",
+          "cosine": 0.9549928307533264
+        },
+        {
+          "name": "dog2",
+          "cosine": 0.14752712845802307
+        },
+        {
+          "name": "cat",
+          "cosine": 0.03471935912966728
+        }
+      ]
+    },
+    {
+      "query": "dog2",
+      "expected": "dog2",
+      "rank": 1,
+      "ranked": [
+        {
+          "name": "dog2",
+          "cosine": 0.9804868698120117
+        },
+        {
+          "name": "dog1",
+          "cosine": 0.12360765039920807
+        },
+        {
+          "name": "cat",
+          "cosine": 0.07276112586259842
+        }
+      ]
+    },
+    {
+      "query": "cat",
+      "expected": "cat",
+      "rank": 1,
+      "ranked": [
+        {
+          "name": "cat",
+          "cosine": 0.9753862619400024
+        },
+        {
+          "name": "dog2",
+          "cosine": 0.0763351172208786
+        },
+        {
+          "name": "dog1",
+          "cosine": 0.03615500032901764
+        }
+      ]
+    }
+  ]
+}

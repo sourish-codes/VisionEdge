@@ -1,0 +1,85 @@
+{
+  "scope": "Three public images with known object classes; class presence and mask coverage checks only, not pixel accuracy or mIoU. Caption is a qualitative check.",
+  "segmentation_labels": [
+    "background",
+    "cat"
+  ],
+  "segmentation_median_ms": 61.15194999983942,
+  "fast": {
+    "examples": [
+      {
+        "name": "dog1",
+        "source": "https://raw.githubusercontent.com/pytorch/vision/main/gallery/assets/dog1.jpg",
+        "expected_class": "dog",
+        "predicted_classes": [
+          "background",
+          "cat"
+        ],
+        "expected_present": false
+      },
+      {
+        "name": "dog2",
+        "source": "https://raw.githubusercontent.com/pytorch/vision/main/gallery/assets/dog2.jpg",
+        "expected_class": "dog",
+        "predicted_classes": [
+          "background",
+          "cat",
+          "dog"
+        ],
+        "expected_present": true
+      },
+      {
+        "name": "person",
+        "source": "https://storage.googleapis.com/mediapipe-assets/pose.jpg",
+        "expected_class": "person",
+        "predicted_classes": [
+          "background",
+          "person"
+        ],
+        "expected_present": true
+      }
+    ],
+    "expected_class_hits": 2,
+    "timed_frames": 12,
+    "median_ms": 61.15194999983942
+  },
+  "quality": {
+    "examples": [
+      {
+        "name": "dog1",
+        "source": "https://raw.githubusercontent.com/pytorch/vision/main/gallery/assets/dog1.jpg",
+        "expected_class": "dog",
+        "predicted_classes": [
+          "background",
+          "dog"
+        ],
+        "expected_present": true
+      },
+      {
+        "name": "dog2",
+        "source": "https://raw.githubusercontent.com/pytorch/vision/main/gallery/assets/dog2.jpg",
+        "expected_class": "dog",
+        "predicted_classes": [
+          "background",
+          "dog"
+        ],
+        "expected_present": true
+      },
+      {
+        "name": "person",
+        "source": "https://storage.googleapis.com/mediapipe-assets/pose.jpg",
+        "expected_class": "person",
+        "predicted_classes": [
+          "background",
+          "person"
+        ],
+        "expected_present": true
+      }
+    ],
+    "expected_class_hits": 3,
+    "timed_frames": 12,
+    "median_ms": 525.655250001364
+  },
+  "caption_ms": 29725.920799999585,
+  "caption": "Dog."
+}

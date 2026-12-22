@@ -1,0 +1,19 @@
+# Install CPU PyTorch separately using its official CPU wheel index.
+numpy>=2.0
+Pillow>=11.0
+truststore>=0.10
+
+# For detection install torchvision==0.29.2 separately using the CPU wheel index.
+
+# Optional local research OCR
+transformers==5.27.1
+sentencepiece==0.2.3
+protobuf==7.37.1
+
+# Optional local motion lab
+mediapipe==1.5.0
+
+# Optional ONNX optimization benchmark
+onnx==1.24.0
+onnxscript==0.7.2
+onnxruntime==1.32.0

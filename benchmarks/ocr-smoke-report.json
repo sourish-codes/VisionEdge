@@ -1,0 +1,31 @@
+{
+  "model": "microsoft/trocr-small-handwritten",
+  "revision": "959398e1e35ce99c83e60f83b35c1187d4508a0b",
+  "device": "cpu",
+  "threads": 2,
+  "scope": "Three rendered cursive font examples only, not independent handwriting or generalization evidence. Includes preprocessing and generation, excludes model initialization and HTTP.",
+  "font": "segoesc.ttf",
+  "examples": [
+    {
+      "expected": "The quick brown fox",
+      "predicted": "The quick brown fox .",
+      "processing_ms": 469.8492999996233,
+      "character_edits": 2
+    },
+    {
+      "expected": "Hello world",
+      "predicted": "Helloworld",
+      "processing_ms": 346.74989999984973,
+      "character_edits": 1
+    },
+    {
+      "expected": "VisionEdge",
+      "predicted": "visionEdge .",
+      "processing_ms": 482.06179999760934,
+      "character_edits": 3
+    }
+  ],
+  "median_processing_ms": 469.8492999996233,
+  "exact_matches": 0,
+  "character_error_rate": 0.15
+}

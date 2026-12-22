@@ -1,0 +1,36 @@
+{
+  "scope": "One public demo photo and a blank negative, no expression classification accuracy or mental-state claim.",
+  "source": "https://storage.googleapis.com/mediapipe-assets/business-person.png",
+  "visible_cues": [
+    {
+      "label": "Smile-like mouth movement",
+      "score": 0.6097
+    },
+    {
+      "label": "Brow contraction",
+      "score": 0.1772
+    },
+    {
+      "label": "Closed eyes",
+      "score": 0.0449
+    },
+    {
+      "label": "Raised eyebrows",
+      "score": 0.0181
+    },
+    {
+      "label": "Puckered lips",
+      "score": 0.0025
+    },
+    {
+      "label": "Open jaw",
+      "score": 0.0008
+    }
+  ],
+  "labels": [
+    "Smile-like mouth movement"
+  ],
+  "blank_negative_passed": true,
+  "median_ms": 15.802999998413725,
+  "timed_frames": 10
+}

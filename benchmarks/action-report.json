@@ -1,0 +1,30 @@
+{
+  "scope": "One public TorchVision tutorial video, sampled at 15 FPS over one second. Outputs and latency checked; no independent action accuracy labels or production throughput.",
+  "source": "https://raw.githubusercontent.com/pytorch/vision/main/test/assets/videos/WUzgd7C1pWA.mp4",
+  "frames": 16,
+  "sample_fps": 15,
+  "predictions": [
+    {
+      "label": "waiting in line",
+      "score": 0.6930356621742249
+    },
+    {
+      "label": "pushing cart",
+      "score": 0.037487953901290894
+    },
+    {
+      "label": "salsa dancing",
+      "score": 0.020751550793647766
+    },
+    {
+      "label": "zumba",
+      "score": 0.018918978050351143
+    },
+    {
+      "label": "driving car",
+      "score": 0.017671480774879456
+    }
+  ],
+  "median_ms": 836.078100001032,
+  "timed_clips": 3
+}

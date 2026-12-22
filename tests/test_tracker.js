@@ -1,0 +1,10 @@
+"use strict";
+const assert=require("node:assert/strict"),{IoUTracker,iou}=require("../web/tracker.js");
+const d=(label,box)=>({label,box,score:.9});
+assert.equal(iou([0,0,1,1],[0,0,1,1]),1);assert.equal(iou([0,0,.1,.1],[.5,.5,1,1]),0);
+const t=new IoUTracker();
+const first=t.update([d("car",[0,0,.3,.4]),d("dog",[.6,.6,.9,.9])]);assert.equal(first.length,2);
+const second=t.update([d("car",[.01,.01,.31,.4]),d("dog",[.61,.61,.91,.91])]);assert.equal(second[0].id,first[0].id);assert.equal(t.counts.car,1);
+t.update([]);t.update([]);t.update([]);const again=t.update([d("car",[.01,.01,.31,.4])]);assert.notEqual(again[0].id,first[0].id);assert.equal(t.counts.car,2);
+const labelChange=t.update([d("bus",[.01,.01,.31,.4])]);assert.notEqual(labelChange[0].id,again[0].id);
+console.log("Tracker tests passed: overlap, class-aware matching, persistence, expiry and counts.");

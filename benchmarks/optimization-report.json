@@ -1,0 +1,42 @@
+{
+  "scope": "All 10,000 official MNIST test examples; 256 training-only calibration samples; fixed batch 1, 2 CPU threads. Warm timing excludes preprocessing, model loading and HTTP but includes framework invocation.",
+  "device": "CPU",
+  "torch": "2.16.0+cpu",
+  "onnxruntime": "1.32.0",
+  "weights_sha256": "342a4ccb0b4874c03484ad4af152b27198a5d6f096aa9a035c1f1b1b2a995612",
+  "calibration_seed": 2026,
+  "test_examples": 10000,
+  "calibration_examples": 256,
+  "results": [
+    {
+      "mode": "PyTorch FP32",
+      "size_bytes": 427305,
+      "accuracy": 0.9829,
+      "agreement_with_pytorch": 1.0,
+      "p50_ms": 0.47374999849125743,
+      "p95_ms": 0.7454150007106364,
+      "timed_examples": 1000,
+      "sha256": "342a4ccb0b4874c03484ad4af152b27198a5d6f096aa9a035c1f1b1b2a995612"
+    },
+    {
+      "mode": "ONNX FP32",
+      "size_bytes": 438816,
+      "accuracy": 0.9829,
+      "agreement_with_pytorch": 1.0,
+      "p50_ms": 0.08759999764151871,
+      "p95_ms": 0.1396049972754554,
+      "timed_examples": 1000,
+      "sha256": "cac29ab20fe8c935d9fbe69ff45f10783f8d178de16e6c89dc621d6f36661599"
+    },
+    {
+      "mode": "ONNX INT8 QDQ",
+      "size_bytes": 128311,
+      "accuracy": 0.9811,
+      "agreement_with_pytorch": 0.9953,
+      "p50_ms": 0.1748000013321871,
+      "p95_ms": 0.2609550003398908,
+      "timed_examples": 1000,
+      "sha256": "b5c054467c6fb7e1a2f9bcaa940ec0bf577a5180794e63eaf1dfaa6a88c10877"
+    }
+  ]
+}

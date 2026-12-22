@@ -1,0 +1,45 @@
+{
+  "scope": "Two public example images plus blank negative; model-only warm CPU checks, no generalization or FPS claim.",
+  "samples": [
+    {
+      "mode": "pose",
+      "source": "https://storage.googleapis.com/mediapipe-assets/pose.jpg",
+      "poses": 1,
+      "pose_points": [
+        33
+      ],
+      "hands": 0,
+      "hand_points": [],
+      "gestures": [],
+      "mask": true
+    },
+    {
+      "mode": "gesture",
+      "source": "https://storage.googleapis.com/mediapipe-assets/thumb_up.jpg",
+      "poses": 0,
+      "pose_points": [],
+      "hands": 1,
+      "hand_points": [
+        21
+      ],
+      "gestures": [
+        {
+          "label": "Thumb_Up",
+          "score": 0.74334
+        }
+      ],
+      "mask": false
+    }
+  ],
+  "blank_negative_passed": true,
+  "timings": {
+    "pose": {
+      "median_ms": 32.41799999887007,
+      "n": 10
+    },
+    "gesture": {
+      "median_ms": 24.489350000294507,
+      "n": 10
+    }
+  }
+}

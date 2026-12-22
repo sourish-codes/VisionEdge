@@ -1,0 +1,32 @@
+{
+  "model": "SSDLite320 MobileNetV3 Large COCO V1",
+  "device": "CPU",
+  "threads": 2,
+  "torch": "2.16.0+cpu",
+  "torchvision": "0.29.2+cpu",
+  "upstream_coco_box_map": 21.3,
+  "upstream_metric_scope": "Published TorchVision COCO box mAP; not evaluated locally.",
+  "source": "https://raw.githubusercontent.com/pytorch/vision/main/gallery/assets/",
+  "samples": [
+    {
+      "sample": "dog1.jpg",
+      "labels": [
+        "dog"
+      ],
+      "detections": 1
+    },
+    {
+      "sample": "dog2.jpg",
+      "labels": [
+        "dog"
+      ],
+      "detections": 1
+    }
+  ],
+  "timed_frames": 20,
+  "threshold": 0.45,
+  "p50_ms": 106.1059000021487,
+  "p95_ms": 176.67764500147314,
+  "scope": "Two official TorchVision example images, 10 repeats each; transforms, model and postprocessing, no HTTP or decoding. Demo latency only.",
+  "weights_sha256": "a79551df90c79834bcd3bb3845ef9d966b5449a3a9b2833ae8404778ca5d65d2"
+}
