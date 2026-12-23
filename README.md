@@ -1,5 +1,10 @@
 # VisionEdge AI
 
+Live Demo: Launch VisionEdge AI
+[https://sourish-codes.github.io/VisionEdge/]
+
+The public demo supports digit recognition, number recognition and Grad-CAM. All nine labs are available in the local edition.
+
 **An independent CPU-first visual intelligence research workbench.**
 
 VisionEdge combines a convolutional digit recognizer trained from random initialization, local transformer OCR, object detection and temporal association, pose/gesture and expression cues, semantic segmentation, multimodal captions, visual similarity retrieval and short-video action classification. The browser workspaces expose model outputs, actual benchmarks, and error cases rather than simulated AI responses.
