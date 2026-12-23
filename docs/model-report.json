@@ -1,0 +1,285 @@
+{
+  "browser_weights_sha256": "89917cd9a8ed873bbd10fca3f7bddfa15c12687e4d74b2b6872afce5750325c9",
+  "status": {
+    "report": {
+      "dataset": "MNIST",
+      "dataset_counts": {
+        "train": 55000,
+        "validation": 5000,
+        "test": 10000
+      },
+      "seed": 42,
+      "epochs": 3,
+      "best_epoch": 3,
+      "batch_size": 128,
+      "device": "cpu",
+      "torch_version": "2.16.0+cpu",
+      "platform": "Linux",
+      "threads": 4,
+      "history": [
+        {
+          "epoch": 1,
+          "training_loss": 0.424765135064992,
+          "validation_accuracy": 0.9596
+        },
+        {
+          "epoch": 2,
+          "training_loss": 0.11503435351523486,
+          "validation_accuracy": 0.9774
+        },
+        {
+          "epoch": 3,
+          "training_loss": 0.08135719197880138,
+          "validation_accuracy": 0.9818
+        }
+      ],
+      "test": {
+        "accuracy": 0.9829,
+        "macro_f1": 0.9828005230755139,
+        "per_class_recall": [
+          0.9948979591836735,
+          0.9911894273127754,
+          0.9815891472868217,
+          0.9811881188118812,
+          0.9796334012219959,
+          0.9820627802690582,
+          0.988517745302714,
+          0.9785992217898832,
+          0.9835728952772074,
+          0.9672943508424182
+        ],
+        "confusion_matrix": [
+          [
+            975,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            2,
+            0
+          ],
+          [
+            0,
+            1125,
+            2,
+            0,
+            0,
+            0,
+            2,
+            1,
+            5,
+            0
+          ],
+          [
+            6,
+            1,
+            1013,
+            2,
+            0,
+            0,
+            0,
+            3,
+            7,
+            0
+          ],
+          [
+            0,
+            0,
+            3,
+            991,
+            0,
+            6,
+            0,
+            4,
+            6,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            1,
+            962,
+            0,
+            7,
+            1,
+            2,
+            7
+          ],
+          [
+            2,
+            0,
+            1,
+            0,
+            0,
+            876,
+            6,
+            1,
+            4,
+            2
+          ],
+          [
+            3,
+            1,
+            0,
+            0,
+            1,
+            3,
+            947,
+            0,
+            3,
+            0
+          ],
+          [
+            0,
+            1,
+            14,
+            2,
+            0,
+            0,
+            0,
+            1006,
+            3,
+            2
+          ],
+          [
+            3,
+            0,
+            3,
+            2,
+            1,
+            0,
+            1,
+            4,
+            958,
+            2
+          ],
+          [
+            3,
+            4,
+            0,
+            3,
+            2,
+            7,
+            1,
+            6,
+            7,
+            976
+          ]
+        ]
+      },
+      "training_seconds": 42.218351052,
+      "parameters": 105866,
+      "weights_bytes": 427305,
+      "weights_sha256": "342a4ccb0b4874c03484ad4af152b27198a5d6f096aa9a035c1f1b1b2a995612",
+      "inference": {
+        "samples": 200,
+        "p50_ms": 0.1945779999914521,
+        "p95_ms": 0.295194499955187,
+        "scope": "warm batch-1 model forward only; excludes preprocessing and HTTP"
+      }
+    },
+    "sequence_report": {
+      "dataset": "Synthetic sequences from distinct held-out MNIST test images",
+      "scope": "One line of clearly separated, composited digits; not arbitrary handwriting photos or touching digits.",
+      "seed": 2026,
+      "sequences": 200,
+      "characters": 700,
+      "exact_accuracy": 0.91,
+      "segmentation_count_accuracy": 0.99,
+      "character_error_rate": 0.027142857142857142,
+      "per_length": [
+        {
+          "length": 2,
+          "sequences": 50,
+          "exact_correct": 45,
+          "segmentation_count_correct": 49,
+          "character_errors": 5,
+          "characters": 100,
+          "exact_accuracy": 0.9,
+          "character_error_rate": 0.05
+        },
+        {
+          "length": 3,
+          "sequences": 50,
+          "exact_correct": 48,
+          "segmentation_count_correct": 50,
+          "character_errors": 2,
+          "characters": 150,
+          "exact_accuracy": 0.96,
+          "character_error_rate": 0.013333333333333334
+        },
+        {
+          "length": 4,
+          "sequences": 50,
+          "exact_correct": 45,
+          "segmentation_count_correct": 50,
+          "character_errors": 6,
+          "characters": 200,
+          "exact_accuracy": 0.9,
+          "character_error_rate": 0.03
+        },
+        {
+          "length": 5,
+          "sequences": 50,
+          "exact_correct": 44,
+          "segmentation_count_correct": 49,
+          "character_errors": 6,
+          "characters": 250,
+          "exact_accuracy": 0.88,
+          "character_error_rate": 0.024
+        }
+      ],
+      "example_errors": [
+        {
+          "expected": "32",
+          "predicted": "72"
+        },
+        {
+          "expected": "59",
+          "predicted": "58"
+        },
+        {
+          "expected": "29",
+          "predicted": "24"
+        },
+        {
+          "expected": "80",
+          "predicted": "86"
+        },
+        {
+          "expected": "01",
+          "predicted": "011"
+        },
+        {
+          "expected": "463",
+          "predicted": "863"
+        },
+        {
+          "expected": "984",
+          "predicted": "986"
+        },
+        {
+          "expected": "1363",
+          "predicted": "1303"
+        },
+        {
+          "expected": "7452",
+          "predicted": "7472"
+        },
+        {
+          "expected": "6793",
+          "predicted": "6795"
+        }
+      ],
+      "p50_ms": 2.7579439999954047,
+      "p95_ms": 8.731829450061888,
+      "latency_scope": "segmentation, preprocessing and batch inference on local CPU; excludes HTTP",
+      "weights_sha256": "342a4ccb0b4874c03484ad4af152b27198a5d6f096aa9a035c1f1b1b2a995612"
+    }
+  },
+  "scope": "Python trained model benchmarks, not browser pipeline accuracy. Browser uses bilinear resizing instead of PIL Lanczos."
+}
