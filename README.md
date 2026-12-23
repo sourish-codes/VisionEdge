@@ -11,6 +11,24 @@ VisionEdge combines a convolutional digit recognizer trained from random initial
 
 **Author:** Sourish Saha · [sourish-codes](https://github.com/sourish-codes)
 
+## Project Showcase
+
+### Homepage
+
+![VisionEdge AI Homepage](docs/demo-media/home.jpg)
+
+### Handwritten Digit Recognition
+
+![Digit Recognition](docs/demo-media/digit.jpg)
+
+### Multi-Digit Number Recognition
+
+![Number Recognition](docs/demo-media/number.jpg)
+
+### Grad-CAM Model Explainability
+
+![Grad-CAM](docs/demo-media/grad-cam.jpg)
+
 ## User guide
 
 Use the **How to use** corner shortcut or open http://127.0.0.1:8001/guide after starting the server. The [User Guide](docs/USER_GUIDE.md) explains each lab, its inputs, outputs and limits.
